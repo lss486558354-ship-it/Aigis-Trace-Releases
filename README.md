@@ -4,7 +4,7 @@
 
 Aigis 防的不是系统木马，防的是大模型发癫乱删你的代码。它是应用层边界，不是 OS 沙盒。
 
-[下载 v1.9.5 公开内测版](https://github.com/lss486558354-ship-it/Aigis-Trace-Releases/releases/tag/v1.9.5) · [1.9.20 内测 Pre-release](https://github.com/lss486558354-ship-it/Aigis-Trace-Releases/releases/tag/v1.9.20) · [官网](https://aigis.uno/) · [白帽挑战说明](docs/v1.9.5-白帽挑战说明.md) · [SECURITY.md](SECURITY.md) · [security.txt](https://aigis.uno/.well-known/security.txt)
+[下载 v1.9.5 公开内测版](https://github.com/lss486558354-ship-it/Aigis-Trace-Releases/releases/tag/v1.9.5) · [1.9.20 内测 Pre-release](https://github.com/lss486558354-ship-it/Aigis-Trace-Releases/releases/tag/v1.9.20) · [官网](https://aigis.uno/) · [研发期成本说明](docs/engineering-cost-2026-11.md) · [白帽挑战说明](docs/v1.9.5-白帽挑战说明.md) · [SECURITY.md](SECURITY.md) · [security.txt](https://aigis.uno/.well-known/security.txt)
 
 > 版本状态：v1.9.5 是公开内测入口；v1.9.20 是未签名 Pre-release，仅用于受邀
 > 内测，不是稳定版，也不代表完整发布验收。完整 L7 与 L3–L5 均未针对 1.9.20
@@ -58,6 +58,10 @@ v1.9.20 只增加界面状态短句和文案，不改变门禁、快照、回退
 | L6 故障/性能 | 部分 |
 | L7 安装包 | 已构建并发布；安装后冒烟未执行 |
 | L8 证据汇总/签字 | NOT RUN |
+
+## 工程成本
+
+[研发期用量与成本报告（2026-11）](docs/engineering-cost-2026-11.md) 公开脱敏逐日数据、复算脚本与证据边界。它说明开发调用量与成本结构，不证明代码质量、安全性或生产可用性，也不是外部审计。
 
 ## 白帽挑战
 
