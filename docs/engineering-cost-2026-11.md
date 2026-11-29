@@ -114,7 +114,8 @@ node docs/verify-cost-report.mjs
 - 命中率 98.21%、平均 input/output、单请求成本与每百万 tokens 成本；
 - CSV 的 SHA-256。
 
-`docs/SHA256SUMS` 固定 CSV 与脚本的校验和。CSV 的 SHA-256 为 `5ffabf6240cdc870bde1d40d76c6ce399f4cd66e98833289c53d6c7e35d4bc9c`。
+`docs/SHA256SUMS` 固定 CSV 与脚本的校验和。CSV 的 SHA-256 为 `5ffabf6240cdc870bde1d40d76c6ce399f4cd66e98833289c53d6c7e35d4bc9c`。  
+在 `docs/` 目录下可运行 `sha256sum -c SHA256SUMS` 校验。
 
 预期最后一行：`PASS: public cost table reconciles with the report`。
 
